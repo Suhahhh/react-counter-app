@@ -1,0 +1,49 @@
+.counter-card {
+  width: 400px;
+  padding: 2rem;
+  background: rgb(186, 187, 187);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.count-value {
+  margin: 20px 0;
+  font-size: 3rem;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.button-group button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.warning {
+  color: red;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.button-group button:first-child {
+  background-color: #303330;
+  color: white;
+}
+
+.button-group button:nth-child(2) {
+  background-color: #303330;
+  color: white;
+}
+
+.button-group button:nth-child(3) {
+  background-color: #303330;
+  color: white;
+}
